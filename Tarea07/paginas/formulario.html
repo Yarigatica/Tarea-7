@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Formulario de Quejas</title>
+    <link rel="stylesheet" href="formulario.css" />
+  </head>
+
+  <body>
+    <h1>Formulario de Quejas</h1>
+
+    <form action="envio.html" method="get">
+      <!-- Nombre -->
+      <label for="nombre">Nombre completo:</label><br />
+      <input type="text" id="nombre" name="nombre" required /><br /><br />
+
+      <!-- Correo -->
+      <label for="correo">Correo electrónico:</label><br />
+      <input type="email" id="correo" name="correo" required /><br /><br />
+
+      <!-- Teléfono -->
+      <label for="telefono">Teléfono:</label><br />
+      <input type="tel" id="telefono" name="telefono" /><br /><br />
+
+      <!-- Tipo de queja -->
+      <label for="tipo">Tipo de queja:</label><br />
+      <select id="tipo" name="tipo">
+        <option value="servicio">Servicio</option>
+        <option value="producto">Producto</option>
+        <option value="atencion">Atención al cliente</option>
+        <option value="otro">Otro</option></select
+      ><br /><br />
+
+      <!-- Prioridad -->
+      <label>Prioridad:</label><br />
+      <input type="radio" name="prioridad" value="baja" /> Baja<br />
+      <input type="radio" name="prioridad" value="media" /> Media<br />
+      <input type="radio" name="prioridad" value="alta" /> Alta<br /><br />
+
+      <!-- Fecha -->
+      <label for="fecha">Fecha del incidente:</label><br />
+      <input type="date" id="fecha" name="fecha" /><br /><br />
+
+      <!-- Adjuntar archivo -->
+      <label for="archivo">Adjuntar evidencia:</label><br />
+      <input type="file" id="archivo" name="archivo" /><br /><br />
+
+      <!-- Comentarios -->
+      <label for="mensaje">Descripción de la queja:</label><br />
+      <textarea
+        id="mensaje"
+        name="mensaje"
+        rows="4"
+        cols="40"
+        required
+      ></textarea
+      ><br /><br />
+
+      <!-- Aceptación -->
+      <input type="checkbox" name="acepta" required />
+      <label>Acepto que la información es correcta</label><br /><br />
+
+      <!-- Botón -->
+      <button type="submit">Enviar</button>
+    </form>
+  </body>
+</html>

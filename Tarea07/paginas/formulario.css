@@ -1,0 +1,11 @@
+body {
+  font-family: "Times New Roman", Times, serif, sans-serif;
+  background-color: #dcdcdc;
+  margin: 0;
+  padding: 20px;
+}
+
+h1 {
+  font-family: initial;
+  color: #210ad0;
+}

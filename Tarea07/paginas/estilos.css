@@ -1,0 +1,33 @@
+body {
+  font-family: "Times New Roman", Times, serif, sans-serif;
+  color: white;
+  background-color: black;
+  margin: 0;
+  padding: 20px;
+}
+h1 {
+  font-family: "Times New Roman", Times, serif, sans-serif;
+  color: white;
+}
+h2 {
+  font-family: Cambria, Cochin, Georgia, Times, "Times New Roman", serif;
+  color: rgba(47, 14, 63, 0.747);
+}
+.barra {
+  background-color: rgb(0, 0, 0);
+  width: 800px;
+  padding: 10px;
+
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  font-family: sans-serif;
+}
+
+p {
+  background-color: transparent;
+  width: 800px;
+  padding: 10px;
+  border-radius: 5px;
+  border: 2px solid #05c812;
+  font-family: cursive;
+}
